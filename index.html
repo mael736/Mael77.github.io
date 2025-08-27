@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kilala Kita</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff0f5;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #d63384;
+    }
+    form {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0px 0px 10px #aaa;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    .gender {
+      display: flex;
+      gap: 20px;
+      margin-top: 5px;
+    }
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 10px;
+      border: none;
+      background: #d63384;
+      color: white;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #f06292;
+    }
+  </style>
+</head>
+<body>
+  <h1>💌 Form Para Makilala Kita ng Lubos 💌</h1>
+
+  <form action="https://formspree.io/f/myzdypdp" method="POST">
+
+    <label>Pangalan:</label>
+    <input type="text" name="name" required>
+
+    <label>Ilang taon ka na?</label>
+    <input type="number" name="age" required>
+
+    <label>Kasarian:</label>
+    <div class="gender">
+      <label><input type="radio" name="gender" value="Lalaki" required> Lalaki</label>
+      <label><input type="radio" name="gender" value="Babae" required> Babae</label>
+    </div>
+
+    <label>Kailan ang birthdy mo?</label>
+    <input type="date" name="birthday" required>
+
+    <label>Saan ka ipinanganak?</label>
+    <input type="text" name="birthplace" required>
+
+    <!-- Mga Tanong -->
+    <label>1. Ano ang paborito mong libangan?</label>
+    <input type="text" name="q1" required>
+
+    <label>2. Ano ang paborito mong pagkain?</label>
+    <input type="text" name="q2" required>
+
+    <label>3. Ano ang paborito mong inumin?</label>
+    <input type="text" name="q3" required>
+
+    <label>4. Ano ang paborito mong kanta o music artist?</label>
+    <input type="text" name="q4" required>
+
+    <label>5. Ano ang paborito mong kulay?</label>
+    <input type="text" name="q5" required>
+
+    <label>6. Ano ang paborito mong palabas o pelikula?</label>
+    <input type="text" name="q6" required>
+
+    <label>7. Ano ang paborito mong subject?</label>
+    <input type="text" name="q7" required>
+
+    <label>8. Ano ang paborito mong sport?</label>
+    <input type="text" name="q8" required>
+
+    <label>9. Ano ang paborito mong lugar na puntahan?</label>
+    <input type="text" name="q9" required>
+
+    <label>10. Ano ang pangarap mong trabaho?</label>
+    <input type="text" name="q10" required>
+
+    <label>11. Sino ang iniidolo mo?</label>
+    <input type="text" name="q11" required>
+
+    <label>12. Ano ang paborito mong pet?(Aso, pusa, atbp)</label>
+    <input type="text" name="q12" required>
+
+    <label>13. Pangalan ng Papa mo?</label>
+    <input type="text" name="q13" required>
+
+    <label>14. Pangalan ng Mama mo?</label>
+    <input type="text" name="q14" required>
+
+    <label>15. Pangalan ng kapatid mo?</label>
+    <input type="text" name="q15" required>
+
+    <label>16. Ano ang paborito mong panahon (tag-init, tag-ulan, atbp.)?</label>
+    <input type="text" name="q16" required>
+
+    <label>17. Ano ang paborito mong cartoon o anime?</label>
+    <input type="text" name="q17" required>
+
+    <label>18. Ano ang paborito mong laro (mobile/PC/console)?</label>
+    <input type="text" name="q18" required>
+
+    <label>19. Ano ang nagpapasaya sa’yo?</label>
+    <input type="text" name="q19" required>
+
+    <label>20. Ano ang nagpapalungkot sa’yo?</label>
+    <input type="text" name="q20" required>
+
+    <label>21. Ano ang pinakamalaking pangarap mo?</label>
+    <input type="text" name="q21" required>
+
+    <label>22. Sino ang matalik mong kaibigan?</label>
+    <input type="text" name="q22" required>
+
+    <label>23. Ano ang paborito mong alaala noong bata ka pa?</label>
+    <input type="text" name="q23" required>
+
+    <label>24. Anong bansa ang gusto mong puntahan balang araw?</label>
+    <input type="text" name="q24" required>
+
+    <label>25. Ano ang pinaka-pinahahalagahan mo sa isang tao?</label>
+    <input type="text" name="q25" required>
+
+    <button type="submit">Ipasa</button>
+  </form>
+</body>
+</html>
